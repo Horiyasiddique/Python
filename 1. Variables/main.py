@@ -15,5 +15,5 @@ print(matric)
 
 #Naming cnventions in Python
 fullName = "Hooriya Siddiqui" # camel case
-FullName = "Hooriya Siddiqui" # pascal case
+FullName = "Hooriya Siddiqui" # pascal case 
 full_name = "Hooriya Siddiqui" #snake case

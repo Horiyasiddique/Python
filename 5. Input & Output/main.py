@@ -1,9 +1,10 @@
 # (5) Input & Output
 
-# Q1. Ask the user for their name and age, then print:
+# Q1. Ask the user for their name, ride name and height, then print:
 name = str(input("What's your name? "))
-age = int(input("What's your age? "))
-print(f"Hello {name}! You're {age} years old.") # formatted string
+ride = str(input("What's your ride? "))
+age = float(input("What's your height? "))
+print(f"Hello {name}! You're {age} tall. You travel in {ride} to reach your campus") # formatted string
 
 # Q2. Take two numbers as input from the user and print their: Sum, Difference, Product
 val1 = int(input("Enter First Number: "))
