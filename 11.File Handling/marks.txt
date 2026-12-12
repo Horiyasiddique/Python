@@ -1,0 +1,5 @@
+Hooriya,100
+Zehra,98
+Haniya,67
+Bushra,89
+Zara,95

@@ -1,0 +1,10 @@
+STUDENT DETAILS: 
+
+Student Name: Aisha
+Student Roll Number: 123456
+Student Course: Web Development
+
+Student Name: Sadia
+Student Roll Number: 45678
+Student Course: Data Science
+
