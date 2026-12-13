@@ -1,10 +1,24 @@
-STUDENT DETAILS: 
+Student Name: Hamza
+Student Roll Number: 1
+Student Course: Agentic AI
 
-Student Name: Aisha
-Student Roll Number: 123456
-Student Course: Web Development
-
-Student Name: Sadia
-Student Roll Number: 45678
+Student Name: Hasan
+Student Roll Number: 2
 Student Course: Data Science
+
+Student Name: Sakina
+Student Roll Number: 5
+Student Course: Graphic Designing
+
+Student Name: Batool
+Student Roll Number: 4
+Student Course: Data Science
+
+Student Name: Zainab
+Student Roll Number: 7
+Student Course: Video Editing
+
+Student Name: Fatima
+Student Roll Number: 9
+Student Course: Vibe Coding
 

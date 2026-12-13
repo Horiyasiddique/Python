@@ -18,13 +18,50 @@ def view_student_details():
     data = file.read()
     print(data)
 
+# Delete student details function
+
+# Delete student details function
+def delete_student():
+    delete_roll_no = input("Enter student roll number to delete: ")
+
+    file = open("student.txt", "r")
+    data = file.read()
+    file.close()
+
+    records = data.strip().split("\n\n")
+
+    updated_records = []
+    found = False
+
+    for record in records:
+
+        if "Student Roll Number: " + delete_roll_no in record.split("\n"):
+            print("Student Found!")
+            found = True
+
+        else:
+            updated_records.append(record)
+
+    # Write back to file AFTER the loop
+    file = open("student.txt", "w")
+
+    for r in updated_records:
+        file.write(r + "\n\n")
+
+    file.close()
+
+    if found:
+        print("Student Deleted Successfully! ✅")
+    else:
+        print("Student Not Found! ❌")
 
 while True:
     print("1: Add Student")
     print("2: View Student Details")
-    print("3: Exit the program")
+    print("3: Delete Student")
+    print("4: Exit the program")
 
-    choice = input("Enter your choise eg. 1: ")
+    choice = input("Enter your choise: ")
 
     if choice == "1":
        add_students()
@@ -33,6 +70,9 @@ while True:
         view_student_details()
 
     elif choice == "3":
+        delete_student()
+    
+    elif choice == "4":
         print("Existing the program...")
         break
     else:
